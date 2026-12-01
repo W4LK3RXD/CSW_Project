@@ -1,0 +1,75 @@
+
+"use strict";
+
+// Get the Canvas element
+const canvas = document.getElementById("aboutCanvas");
+
+// Get the drawing context
+const ctx = canvas.getContext("2d");
+
+// Create an array for the particles
+const particles = [];
+
+// Create 30 particles
+for (let i = 0; i < 30; i++) {
+
+    particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        size: Math.random() * 4 + 2,
+        speed: Math.random() * 1 + 0.5
+    });
+
+}
+
+// Animation function
+function animate() {
+
+    // Clear the Canvas
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // Draw each particle
+    for (let i = 0; i < particles.length; i++) {
+
+        let particle = particles[i];
+
+        // Draw the particle
+        ctx.beginPath();
+
+        ctx.arc(
+            particle.x,
+            particle.y,
+            particle.size,
+            0,
+            Math.PI * 2
+        );
+
+        ctx.fillStyle = "#5B6CFF";
+        ctx.shadowColor = "#B45CFF";
+        ctx.shadowBlur = 15;
+
+        ctx.fill();
+
+        // Turn off the glow
+        ctx.shadowBlur = 0;
+
+        // Move the particle upward
+        particle.y = particle.y - particle.speed;
+
+        // Reset particle when it reaches the top
+        if (particle.y < 0) {
+
+            particle.y = canvas.height;
+            particle.x = Math.random() * canvas.width;
+
+        }
+
+    }
+
+    // Repeat the animation
+    requestAnimationFrame(animate);
+
+}
+
+// Start the animation
+animate();

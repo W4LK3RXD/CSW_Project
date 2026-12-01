@@ -53,12 +53,14 @@ nav a:hover {
 .intro {
     text-align: center;
     padding: 25px;
+    color: #B45CFF;
 }
 
 .intro p {
     max-width: 700px;
     margin: auto;
     line-height: 1.6;
+    color: #B45CFF;
 }
 
 .animation {
@@ -85,7 +87,7 @@ footer {
 .carousel {
     margin: 100px auto;
     width: 90%;
-    border: 5px solid red;
+    border: 5px solid #B45CFF;
     display: flex;
     overflow-x: auto;
 }

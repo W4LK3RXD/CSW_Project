@@ -1,0 +1,104 @@
+
+/* General page styles */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #10131F;
+    color: white;
+}
+
+/* Header */
+
+header {
+    background-color: #252B45;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #5B6CFF;
+    font-size: 40px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #191D30;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #B45CFF;
+}
+
+/* About creator */
+
+.about-creator {
+    text-align: center;
+    padding: 30px;
+}
+
+.about-creator h2 {
+    color: #B45CFF;
+}
+
+.about-creator p {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.6;
+}
+
+/* About topic */
+
+.about-topic {
+    text-align: center;
+    padding: 30px;
+    background-color: #191D30;
+}
+
+.about-topic h2 {
+    color: #B45CFF;
+}
+
+.about-topic p {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.6;
+}
+
+/* Canvas animation */
+
+.about-animation {
+    text-align: center;
+    padding: 30px;
+}
+
+.about-animation h2 {
+    color: #B45CFF;
+}
+
+#aboutCanvas {
+    width: 90%;
+    max-width: 600px;
+    background-color: #191D30;
+    border: 2px solid #5B6CFF;
+    border-radius: 10px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #252B45;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

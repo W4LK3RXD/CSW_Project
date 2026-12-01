@@ -82,61 +82,38 @@ footer {
 }
 
 /* Game Wheel Thing */
-.game-showcase {
-    text-align: center;
-    padding: 30px 0;
-    overflow: hidden;
-}
-
-.game-showcase h2 {
-    color: #B45CFF;
-}
-
 .carousel {
-    width: 100%;
-    overflow: hidden;
-}
-
-.carousel-track {
+    margin: 100px auto;
+    width: 90%;
+    border: 5px solid red;
     display: flex;
-    width: max-content;
-    animation: slideGames 30s linear infinite;
+    overflow-x: auto;
 }
 
-.game-list {
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.group {
     display: flex;
-    gap: 20px;
-    padding-right: 20px;
-    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 5s infinite linear;
 }
 
-.game-list img {
-    width: 300px;
-    height: 180px;
-    object-fit: contain;
-    object-position: center;
-    background-color: #191D30;
-    border: 2px solid #5B6CFF;
-    border-radius: 10px;
-    flex-shrink: 0;
+.card {
+    flex: 0 0 5em;
+    height: 5em;
+    padding: 1em;
+    background: cornflowerblue;
+    font-size: 3rem;
+    border-radius: .2em;
+    text-align: center;
+    align-content: center;
 }
 
-@keyframes slideGames {
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(-50%);
-    }
-}
-
-.carousel:hover .carousel-track {
-    animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .carousel-track {
-        animation: none;
-    }
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
 }

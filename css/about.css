@@ -3,13 +3,29 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-image: url("../images/gamer-gaming-room-1920x1080-17525.jpg");
+    background-color: #10131F;
+    color: white;
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+
+    top: -10px;
+    left: -10px;
+    right: -10px;
+    bottom: -10px;
+
+    background-image: url("../images/about-background.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-color: #10131F;
-    color: white;
+
+    filter: blur(6px);
+
+    z-index: -2;
 }
 
 /* Header */
@@ -66,17 +82,19 @@ nav a:hover {
 .about-topic {
     text-align: center;
     padding: 30px;
-    background-color: #191D30;
 }
 
 .about-topic h2 {
     color: #B45CFF;
+    text-shadow: 2px 2px 5px #10131F;
 }
 
 .about-topic p {
     max-width: 700px;
     margin: 15px auto;
     line-height: 1.6;
+    color: white;
+    text-shadow: 1px 1px 4px #10131F;
 }
 
 /* Canvas animation */
@@ -98,7 +116,7 @@ nav a:hover {
     width: 100%;
     height: 100%;
 
-    z-index: 0;
+    z-index: -1;
     pointer-events: none;
 }
 

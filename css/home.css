@@ -101,7 +101,7 @@ footer {
     align-items: center;
     justify-content: center;
     gap: 1em;
-    animation: spin 5s infinite linear;
+    animation: spin 15s infinite linear;
     padding-right: 1em;
 }
 

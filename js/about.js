@@ -7,11 +7,23 @@ const canvas = document.getElementById("aboutCanvas");
 // Get the drawing context
 const ctx = canvas.getContext("2d");
 
+// Set the Canvas size
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+
+// Set the initial Canvas size
+resizeCanvas();
+
+// Update the Canvas size when the window changes
+window.addEventListener("resize", resizeCanvas);
+
 // Create an array for the particles
 const particles = [];
 
-// Create 30 particles
-for (let i = 0; i < 30; i++) {
+// Create 60 particles
+for (let i = 0; i < 60; i++) {
 
     particles.push({
         x: Math.random() * canvas.width,
@@ -33,7 +45,7 @@ function animate() {
 
         let particle = particles[i];
 
-        // Draw the particle
+        // Create the particle
         ctx.beginPath();
 
         ctx.arc(
@@ -44,10 +56,12 @@ function animate() {
             Math.PI * 2
         );
 
+        // Set the particle color and glow
         ctx.fillStyle = "#5B6CFF";
         ctx.shadowColor = "#B45CFF";
         ctx.shadowBlur = 15;
 
+        // Draw the particle
         ctx.fill();
 
         // Turn off the glow
@@ -56,7 +70,7 @@ function animate() {
         // Move the particle upward
         particle.y = particle.y - particle.speed;
 
-        // Reset particle when it reaches the top
+        // Reset the particle at the bottom
         if (particle.y < 0) {
 
             particle.y = canvas.height;

@@ -52,10 +52,13 @@ nav a:hover {
     color: #B45CFF;
 }
 
+
 /* Typewriter heading */
 
 .typewriter {
+    display: block;
     width: 0;
+
     margin: 20px auto;
 
     overflow: hidden;
@@ -64,14 +67,30 @@ nav a:hover {
     border-right: 3px solid #5B6CFF;
 
     animation:
-        typing 3s steps(10) forwards,
+        typing-heading 3s steps(18) forwards,
         blink 0.7s infinite;
 }
+
+/* Animate the heading width */
+
+@keyframes typing-heading {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 18ch;
+    }
+}
+
+
 
 /* Typewriter introduction */
 
 .typewriter-text {
+    display: block;
     width: 0;
+
     margin: 20px auto;
 
     overflow: hidden;
@@ -80,19 +99,19 @@ nav a:hover {
     border-right: 3px solid #B45CFF;
 
     animation:
-        typing 4s steps(20) 3s forwards,
+        typing-text 4s steps(44) 3s forwards,
         blink 0.7s infinite;
 }
 
-/* Typing animation */
+/* Animate the introduction width */
 
-@keyframes typing {
+@keyframes typing-text {
     from {
         width: 0;
     }
 
     to {
-        width: 100%;
+        width: 44ch;
     }
 }
 

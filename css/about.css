@@ -1,9 +1,13 @@
-
 /* General page styles */
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
+    background-image: url("images/gamer-gaming-room-1920x1080-17525.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     background-color: #10131F;
     color: white;
 }

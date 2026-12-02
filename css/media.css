@@ -127,22 +127,6 @@ nav a:hover {
     border-radius: 10px;
 }
 
-
-/* Canvas animation section */
-
-.media-animation {
-    text-align: center;
-    padding: 30px;
-}
-
-.media-animation h2 {
-    color: #B45CFF;
-}
-
-.media-animation p {
-    line-height: 1.6;
-}
-
 /* Canvas */
 
 #mediaCanvas {

@@ -64,7 +64,7 @@ nav a:hover {
     border-right: 3px solid #5B6CFF;
 
     animation:
-        typing 3s steps(20) forwards,
+        typing 3s steps(10) forwards,
         blink 0.7s infinite;
 }
 
@@ -80,7 +80,7 @@ nav a:hover {
     border-right: 3px solid #B45CFF;
 
     animation:
-        typing 4s steps(42) 3s forwards,
+        typing 4s steps(20) 3s forwards,
         blink 0.7s infinite;
 }
 
